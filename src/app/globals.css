@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fef7e5;
+  --foreground: #4c4f30;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Paleta André Lucas */
+  --color-cream: #fef7e5;
+  --color-olive: #4c4f30;
+  --color-white: #fbfbf6;
+  --color-gold: #fde9b7;
+  --color-gray: #eee9e9;
+
+  --font-heading: var(--font-arsenal);
+  --font-sans: var(--font-gothic-a1);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-gothic-a1);
+}
